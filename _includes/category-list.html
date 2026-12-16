@@ -1,0 +1,1 @@
+<ul class="category-list">{% assign categories = site.posts | map: 'category' | uniq | sort %}{% for category in categories %}<li><a href="{{ '/blog.html' | relative_url }}?category={{ category | url_encode }}">{{ category }}</a></li>{% else %}<li>發表文章後會列出分類</li>{% endfor %}</ul>

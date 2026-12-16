@@ -1,0 +1,10 @@
+---
+layout: default
+title: 網誌
+---
+<main class="home-shell">
+  <section class="hero"><p class="eyebrow">一個專心寫字的小小實驗　／　EST. 2027</p><h1>寫吃的、寫好看的，<br><em>也寫日常。</em></h1><p class="hero-copy">嗨，我是布蕾嚞。這裡收著每週的周記、突發性熱愛，以及生活裡值得留下來的片刻。</p><a class="button-link" href="{{ '/blog.html' | relative_url }}">逛逛網誌 <span>↗</span></a><div class="hero-index">01 <span>—</span> 週記開始了</div></section>
+  <div class="home-grid"><section class="latest-section"><div class="section-title"><div><p class="eyebrow">LATEST NOTES</p><h2>最近寫了什麼</h2></div><a class="subtle-link" href="{{ '/blog.html' | relative_url }}">全部文章 →</a></div><div class="post-list">{% for post in site.posts limit:5 %}<article class="post-row"><div class="post-date">{{ post.date | date: "%Y.%m.%d" }}</div><div class="post-copy"><p class="post-meta">{{ post.category }}</p><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt | strip_html | truncate: 130 }}</p></div><a class="post-arrow" href="{{ post.url | relative_url }}" aria-label="閱讀文章">↗</a></article>{% else %}<div class="empty-state"><span class="empty-mark">✳</span><h2>第一篇文章正在路上。</h2><p>在 Notion 寫好文章後，匯出 Markdown 並放進 _posts，就會出現在這裡。</p></div>{% endfor %}</div></section>
+    <aside class="sidebar"><section class="side-block"><p class="eyebrow">THE WRITER</p><h2>關於布蕾嚞</h2><p>Ｉ人，興趣是突發性熱愛，併發經常性放棄。35才（2026），至死是少女。</p><a class="subtle-link" href="{{ '/about.html' | relative_url }}">多認識我一點 ↗</a></section><section class="side-block"><p class="eyebrow">CATEGORIES</p><h2>文章分類</h2>{% include category-list.html %}</section><section class="side-block"><p class="eyebrow">BY DATE</p><h2>依發表日期</h2><ul class="archive-list">{% assign months = site.posts | group_by_exp: 'post', "post.date | date: '%Y-%m'" %}{% for month in months %}<li><a href="{{ '/blog.html' | relative_url }}?date={{ month.name }}">{{ month.name }} <span>({{ month.items.size }})</span></a></li>{% else %}<li>發表文章後會列出年月</li>{% endfor %}</ul></section><section class="side-block tiny-note"><p class="eyebrow">A NOTE TO MYSELF</p><p>2027：試著專心<br>把一件事做好。</p></section></aside>
+  </div>
+</main>
