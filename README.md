@@ -27,6 +27,6 @@ Notion 草稿不會自行公開；推送到公開 repository 後，文章內容�
 
 ## 目前狀態
 
-GitHub repository `4menustudio/brei-weekly-notes` 已建立。本次提交後需在 Settings → Pages 選 main/(root) 啟用部署，再檢查 Actions 建置狀態。自備網域尚未提供/設定，因此先以 `https://4menustudio.github.io/brei-weekly-notes/` 為目標網址。留言尚未啟用；giscus 需要 GitHub Discussions 設定。Notion 測試文是草稿，不會放入公開網站。
+GitHub repository `4menustudio/brei-weekly-notes` 已公開，GitHub Pages 使用 main/(root)。網站自訂網域設定為 `https://bruleeluck3.com`；需在網域註冊商 DNS 設定 apex A records（185.199.108.153、185.199.109.153、185.199.110.153、185.199.111.153），建議另設 `www` CNAME 指向 `4menustudio.github.io`，並在 Pages 設定啟用 Enforce HTTPS。DNS 生效後可用 `https://bruleeluck3.com` 瀏覽。留言尚未啟用；giscus 需要 GitHub Discussions 設定。Notion 測試文是草稿，不會放入公開網站。
 
 更多步驟與注意事項請看更新簡報「布蕾嚞周記｜Notion + GitHub 架站指南」。
